@@ -11,6 +11,8 @@
 - [Combination of tag-wahoo.xml and device-theme](#combination-of-tag-wahooxml-and-device-theme)
 - [Adjustments of the device themes](#adjustments-of-the-device-themes)
   - [mapsforge-bolt.xml](#mapsforge-boltxml)
+  - [vtm-element.xml](#vtm-elementxml)
+    - [BOLT](#bolt)
 
 
 # Zoom levels and scale
@@ -66,7 +68,7 @@ This zoom-appear in combination with the settings in the theme on the device (wh
 If a element is included in the map beginning from zoom level 10 (zoom-appear in tag-wahoo.xml) but on the device only displayed beginning with zoom level 12 (zoom-min in mapsforge-bolt.xml), the element is only displayed beginning zoom level 12.
 
 # Adjustments of the device themes
-This chapter documents, which changes are done to the files in `device_themes/adjusted` in comparision to the initial device themes.
+This chapter documents, which changes are done to the files in `device_themes/theme_adjusted` and `device_themes/vtm_theme_poi/` in comparision to the initial device themes.
 
 ## mapsforge-bolt.xml
 - render highway-secondary when zoomed out
@@ -76,3 +78,7 @@ This chapter documents, which changes are done to the files in `device_themes/ad
 - render highway-road only when zoomed in
   - from zoom 14 / 200m on (was zoom 13 / 500m before)
   - to make it clearly arranged when zoomed "out" by zoom 500m
+
+## vtm-element.xml
+### BOLT
+- render highways (tertiary and primary_link) black and thin
